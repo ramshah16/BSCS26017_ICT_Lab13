@@ -1,0 +1,10 @@
+Tasks 1-3: Installed required libraries, configured Pinecone and Cloudflare Workers AI API credentials, and loaded grokking-deep-learning.pdf. 
+Tasks 4-7: Split textbook content using 200/20, 500/50, and 1000/100 chunk size/overlap settings,
+generated embeddings, and uploaded vectors to Pinecone indexes (rollno-chunk200,
+rollno-chunk500, rollno-chunk1000) with recorded chunk counts. 
+Tasks 8-9: Configured the RAG system prompt in Section 4 and verified vector counts across all three Pinecone indexes. 
+Task 10: Launched Gradio interface (debug=True) to test the
+indexes; encountered requests.exceptions.HTTPError: 429 Client Error: Too Many
+Requests from api.cloudflare.com due to shared API rate limits. 
+Tasks 11-12: Compiled BSCS26017_ICT_Lab13_Report, exported the .ipynb notebook, and finalized
+rollno_ICT_log.txt.
